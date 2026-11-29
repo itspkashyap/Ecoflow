@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EcoFlow</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="min-h-screen flex">
+  <aside class="hidden md:flex w-56 shrink-0 flex-col p-4 sticky top-0 h-screen text-white" style="background:#14463d">
+    <div class="flex items-center gap-2 font-black text-lg"><span class="w-8 h-8 rounded-full bg-green-500 grid place-items-center">🍃</span>EcoFlow</div>
+    <p class="text-[10px] mt-1 mb-6" style="color:#bbf7d0b0">Smaller Footprint<br>Brighter Tomorrow</p>
+    <nav id="side" class="space-y-1"></nav>
+    <div class="mt-auto space-y-3">
+      <div class="rounded-xl p-3 flex items-center gap-3" style="background:#1c5a4e"><span class="text-3xl">🔥</span><div><p class="font-black">7 days</p><p class="text-[10px]" style="color:#bbf7d0b0">Eco Streak</p></div></div>
+      <div class="rounded-xl p-3" style="background:#1c5a4e"><div class="flex items-center gap-3"><span class="w-8 h-8 rounded-full bg-green-500 grid place-items-center">🍃</span><div><p class="font-black text-sm">Level 3</p><p class="text-[10px]" style="color:#bbf7d0b0">Eco Warrior</p></div></div>
+        <div class="h-1.5 rounded-full mt-2" style="background:#0004"><div class="h-1.5 bg-green-400 rounded-full" style="width:70%"></div></div><p class="text-[10px] mt-1" style="color:#bbf7d0b0">420 / 600 XP</p></div>
+      <p class="text-[10px]" style="color:#bbf7d099">A greener tomorrow is a brighter tomorrow.</p>
+    </div>
+  </aside>
+  <main class="flex-1 p-4 md:p-5 min-w-0">
+    <div id="tabs" class="md:hidden flex gap-2 overflow-x-auto mb-3 text-xs"></div>
+    <div class="flex items-center gap-4 mb-5">
+      <div class="flex-1 card !py-2 !rounded-xl text-xs mut">🔍 Search tasks, activities, or tips…</div>
+      <span>🔔</span>
+      <div class="flex items-center gap-2"><span class="w-9 h-9 rounded-full bg-slate-400 text-white grid place-items-center text-xs font-bold">AC</span><div class="text-xs leading-tight hidden sm:block"><p class="font-bold">Alex Chen</p><p class="mut">Make an impact</p></div></div>
+    </div>
+    <div id="view"></div>
+  </main>
+</div>
+<script src="js/data.js"></script>
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
